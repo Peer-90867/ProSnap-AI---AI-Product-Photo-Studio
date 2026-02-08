@@ -1,0 +1,7 @@
+{
+  "name": "ProSnap AI - AI Product Photo Studio",
+  "description": "Transform your product photography with AI. Remove backgrounds, clean up imperfections, and add professional filters just by typing instructions using the power of Gemini 2.5 Flash Image.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
